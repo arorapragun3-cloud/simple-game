@@ -9,7 +9,7 @@ This is a simple Rock Paper Scissors game built using Python.
 ## How to run
 1. Install Python
 2. Run the file:
-   python filename.py
+   python game.py
 
 ## Author
 Pragun
